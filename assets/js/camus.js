@@ -18,7 +18,7 @@
         // persistent=true：桌面端目录常驻，可折叠并记忆状态；
         // persistent=false：隐藏折叠按钮，改由右侧目录按钮以模糊遮罩抽屉展开；
         // defaultVisible 仅在 persistent=true 时生效，表示首次访问是否显示目录。
-        sidebar: {persistent: false, defaultVisible: true},
+        sidebar: {persistent: true, defaultVisible: true},
         font: {
             family: '"PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", system-ui, -apple-system, sans-serif',
             size: 15,
